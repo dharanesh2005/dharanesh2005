@@ -1,12 +1,19 @@
 <div align="center">
 
-<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:176BCE,100:00B4D8&height=220&section=header&text=Dharanesh%20Chinnadurai&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=19&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:176BCE,100:00B4D8\&height=220\&section=header\&text=Dharanesh%20Chinnadurai\&fontSize=38\&fontColor=FFFFFF\&fontAlignY=38\&desc=Cloud%20%26%20DevOps%20Engineer\&descSize=19\&descAlignY=58\&animation=fadeIn)" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:176BCE,100:00B4D8&height=220&section=header&text=Dharanesh%20Chinnadurai&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=19&descAlignY=58" width="100%" />
 
-### ☁️ Cloud Engineer | AWS | DevOps | Kubernetes
+<h3>☁️ Cloud Engineer | AWS | DevOps | Kubernetes</h3>
 
-<p>   \<a href="[https://github.com/dharanesh2005](https://github.com/dharanesh2005)">     \<img src="[https://img.shields.io/badge/GitHub-dharanesh2005-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-dharanesh2005-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://linkedin.com/in/dharanesh-c](https://linkedin.com/in/dharanesh-c)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin)" />   \</a> \</p>
+<p>Building, automating and deploying applications using Cloud & DevOps technologies.</p>
 
-**Building, automating and deploying applications using Cloud & DevOps technologies.**
+<p>
+<a href="https://github.com/dharanesh2005">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" />
+</a>
+<a href="https://linkedin.com/in/dharanesh-c">
+<img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
+</a>
+</p>
 
 </div>
 
