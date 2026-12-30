@@ -1,4 +1,4 @@
-&#x20;<div align="center">
+<div align="center">
 
 <img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0F2027,50:176BCE,100:00B4D8&height=220&section=header&text=Dharanesh%20Chinnadurai&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Cloud%20%26%20DevOps%20Engineer&descSize=19&descAlignY=58&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:0F2027,50:176BCE,100:00B4D8\&height=220\&section=header\&text=Dharanesh%20Chinnadurai\&fontSize=38\&fontColor=FFFFFF\&fontAlignY=38\&desc=Cloud%20%26%20DevOps%20Engineer\&descSize=19\&descAlignY=58\&animation=fadeIn)" width="100%" />
 
